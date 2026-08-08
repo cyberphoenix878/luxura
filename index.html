@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LUXORA Estates — Nigerian Property Marketplace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#" class="brand"><b>L</b><span>LUXORA <small>ESTATES</small></span></a>
+  <nav><a href="#properties">Properties</a><a href="#locations">Locations</a><a href="#services">Services</a><a href="#agents">Agents</a></nav>
+  <div class="navRight"><button id="favoritesBtn" class="ghost">♡ <span id="favCount">0</span></button><button id="themeBtn" class="ghost">☾</button><button id="menuBtn" class="ghost mobileOnly">☰</button><a class="outline" href="#contact">Contact</a></div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="heroOverlay"></div>
+ <div class="heroContent">
+  <p class="eyebrow">NIGERIA'S CURATED PROPERTY MARKETPLACE</p>
+  <h1>Find your next <em>address.</em></h1>
+  <p>Buy, rent and discover exceptional homes across Lagos, Abuja, Port Harcourt, Ibadan, Kano and beyond.</p>
+  <form id="searchForm" class="searchPanel">
+   <label>Location<select id="searchLocation"><option value="">All Nigeria</option></select></label>
+   <label>Type<select id="searchType"><option value="">Any property type</option><option>House</option><option>Apartment</option><option>Villa</option><option>Duplex</option><option>Penthouse</option></select></label>
+   <label>Purpose<select id="searchPurpose"><option value="">Buy or rent</option><option>Sale</option><option>Rent</option></select></label>
+   <label>Max price<select id="searchPrice"><option value="">Any price</option><option value="50000000">₦50m</option><option value="100000000">₦100m</option><option value="200000000">₦200m</option><option value="500000000">₦500m</option></select></label>
+   <button class="primary">Search</button>
+  </form>
+ </div>
+</section>
+
+<section class="stats"><div><strong>2,400+</strong><span>Verified listings</span></div><div><strong>18</strong><span>Nigerian cities</span></div><div><strong>140+</strong><span>Property advisors</span></div><div><strong>4.9/5</strong><span>Client rating</span></div></section>
+
+<section id="properties" class="section">
+ <div class="sectionHead"><div><p class="eyebrow">DISCOVER</p><h2>Featured properties</h2><p class="muted">Real property photography, Nigerian locations and practical search tools.</p></div><div class="sortWrap"><select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="new">Newest</option></select></div></div>
+ <div id="activeFilters" class="activeFilters"></div>
+ <div id="propertyGrid" class="grid"></div>
+ <div id="emptyState" class="empty hidden"><h3>No properties found</h3><p>Try another city, property type or price range.</p><button id="clearFilters" class="outline">Clear filters</button></div>
+</section>
+
+<section id="locations" class="section locations">
+ <div class="sectionHead"><div><p class="eyebrow">EXPLORE NIGERIA</p><h2>Homes by location</h2></div></div>
+ <div id="locationGrid" class="locationGrid"></div>
+</section>
+
+<section id="services" class="darkSection">
+ <div><p class="eyebrow">THE LUXORA STANDARD</p><h2>Everything you need to move with confidence.</h2></div>
+ <div class="serviceGrid">
+  <article><span>01</span><h3>Verified listings</h3><p>Clear property details, location, price and viewing information.</p></article>
+  <article><span>02</span><h3>Local advisors</h3><p>Connect with specialists who understand each Nigerian market.</p></article>
+  <article><span>03</span><h3>Viewings made easy</h3><p>Pick a date and receive an instant booking reference.</p></article>
+  <article><span>04</span><h3>Favorites</h3><p>Save properties and compare them later from your browser.</p></article>
+ </div>
+</section>
+
+<section id="agents" class="section"><div class="sectionHead"><div><p class="eyebrow">OUR TEAM</p><h2>Property advisors</h2></div></div><div id="agentGrid" class="agentGrid"></div></section>
+
+<section class="testimonial"><p class="eyebrow">CLIENT STORY</p><blockquote>“The location filters made it easy to compare Lagos and Abuja. We booked our first viewing without making a phone call.”</blockquote><p>— Ada & Tunde, Lagos</p></section>
+
+<section id="contact" class="section contact"><div><p class="eyebrow">CONTACT</p><h2>Tell us what you're looking for.</h2><p class="muted">Our demo enquiry system validates the form and stores your enquiry locally.</p></div>
+<form id="contactForm" class="contactForm"><input name="name" required placeholder="Full name"><input name="email" required type="email" placeholder="Email address"><input name="phone" required placeholder="Phone number"><select name="purpose" required><option value="">I'm interested in...</option><option>Buying</option><option>Renting</option><option>Selling</option><option>Investment</option></select><textarea name="message" required placeholder="Tell us about your ideal property"></textarea><button class="primary">Send enquiry</button><p id="contactMsg"></p></form></section>
+</main>
+
+<footer><div class="brand"><b>L</b><span>LUXORA <small>ESTATES</small></span></div><span>© 2026 LUXORA Estates</span><span>Property marketplace demo</span></footer>
+
+<div id="drawer" class="drawer hidden"><div class="drawerHead"><h2>Saved properties</h2><button id="closeDrawer">×</button></div><div id="favoritesList"></div></div>
+<div id="modal" class="modal hidden"><div class="modalCard"><button id="closeModal" class="close">×</button><div id="modalBody"></div></div></div>
+<script src="js/data.js"></script><script src="js/imageApi.js"></script><script src="js/app.js"></script>
+</body></html>
